@@ -1,0 +1,47 @@
+@if (ViewBag.ErrorMessage != null)
+{
+    <div class="alert alert-danger shadow-sm">
+        <i class="fas fa-exclamation-triangle me-2"></i> @ViewBag.ErrorMessage
+    </div>
+}
+@{
+    ViewData["Title"] = "Kayıt Ol";
+}
+
+<div class="row justify-content-center mt-5">
+    <div class="col-md-5">
+        <div class="card shadow border-0">
+            <div class="card-header bg-midnight text-white text-center py-3">
+                <h4 class="mb-0">Yeni Kayıt Oluştur</h4>
+            </div>
+            <div class="card-body p-4">
+                <form action="/Account/Register" method="post">
+                    <div class="row mb-3">
+                        <div class="col">
+                            <label class="form-label">Ad</label>
+                            <input type="text" name="Ad" class="form-control" placeholder="Ali" required />
+                        </div>
+                        <div class="col">
+                            <label class="form-label">Soyad</label>
+                            <input type="text" name="Soyad" class="form-control" placeholder="Yılmaz" required />
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">E-posta</label>
+                        <input type="email" name="Email" class="form-control" placeholder="ornek@mail.com" required />
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Şifre</label>
+                        <input type="password" name="Sifre" class="form-control" placeholder="******" required />
+                    </div>
+                    <div class="d-grid mt-4">
+                        <button type="submit" class="btn btn-midnight btn-lg">Kayıt Ol</button>
+                    </div>
+                </form>
+            </div>
+            <div class="card-footer bg-light text-center py-3">
+                <span class="small">Zaten hesabın var mı? <a href="/Account/Login" class="text-midnight fw-bold">Giriş Yap</a></span>
+            </div>
+        </div>
+    </div>
+</div>

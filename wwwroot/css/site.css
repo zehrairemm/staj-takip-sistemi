@@ -1,0 +1,42 @@
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0a1a2f, #132f4c);
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+.auth-card {
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+}
+
+.auth-header {
+    background-color: #0a1a2f;
+    color: white;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.auth-body {
+    background-color: #ffffff;
+    padding: 2rem;
+}
+
+.auth-body label {
+    font-weight: 500;
+}
+
+.auth-footer {
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.auth-footer a {
+    color: #0a1a2f;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth-footer a:hover {
+    text-decoration: underline;
+}
