@@ -10,12 +10,14 @@ public class HomeController : Controller
 {
     private readonly ILogger<HomeController> _logger;
     
-    // MacBook Docker SQL Server bağlantı cümlesi
-    private string connectionString = "Server=127.0.0.1,1433;Database=StajTakipDB;User Id=sa;Password=Staj123!;TrustServerCertificate=True;Encrypt=False;";
+    // Bağlantı cümlesi yapılandırmadan okunur (bkz. README > Kurulum)
+    private readonly string connectionString;
 
-    public HomeController(ILogger<HomeController> logger)
+    public HomeController(ILogger<HomeController> logger, IConfiguration configuration)
     {
         _logger = logger;
+        connectionString = configuration.GetConnectionString("DefaultConnection")
+            ?? throw new InvalidOperationException("ConnectionStrings:DefaultConnection ayarlanmamış.");
     }
 
   
